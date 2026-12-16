@@ -2,7 +2,7 @@
 
 **Project:** Wildscape  
 **Research date:** December 16, 2026  
-**Status:** Working draft. Victoria's third-competitor research and peer feedback are still pending.
+**Status:** Working draft.
 
 ## Business idea
 
@@ -146,16 +146,6 @@ Record the actual response, which site they opened, and what they found. Then de
 
 ---
 
-## Third competitor - Victoria's research
-
-**Status:** Assigned, not yet completed.
-
-Victoria's third-competitor research will include the website link and review date, what the site offers and who it serves, how visitors browse or search, details shown on stay cards and individual listings, examples from the original website, strengths and weaknesses for the friends-planning-a-getaway customer, feature ideas Wildscape could learn from, evidence that supports or challenges one of our assumptions, and her recommendation for the stronger presentation approach.
-
-After her research is added, we will compare all three competitors and agree on the direction together.
-
----
-
 ## Team contributions
 
 ### Lekha - @lekhasaravanakumar
@@ -164,12 +154,9 @@ After her research is added, we will compare all three competitors and agree on 
 - Compared their discovery and listing approaches.
 - Drafted the two customer profiles, chosen customer task, feature ideas, assumptions, and proposed test.
 
-### Victoria - @victoriap537
-
 
 ### Shared work still to do
 
-- Review the third competitor research together.
 - Ask a peer to question one assumption and record the real feedback.
 - Decide which ideas to keep, investigate, or leave for later.
 - Update this record with final decisions and links to the related GitHub issue or commit.
