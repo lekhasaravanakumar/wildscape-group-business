@@ -1,6 +1,6 @@
 # Wildscape
 
-Wildscape is a travel discovery concept for people who want to stay somewhere different from a typical hotel or rental. Visitors can discover unusual accommodations—such as treehouses, glass cabins, domes, tiny homes, and remote hideaways—and compare options before deciding where to go.
+Wildscape is for travelers who want more than just another hotel room. Whether it’s waking up in a treehouse, staying in a glass cabin under the stars, or escaping to a quiet hideaway, Wildscape helps people discover unique places worth traveling for. Visitors can explore different types of stays, find inspiration for their next trip, and compare options to find the perfect getaway.
 
 ## Main customers
 
@@ -21,7 +21,7 @@ See [Review 1 research](docs/review-1-research.md) for the working research reco
 
 ## Team
 
-- **Lekha** — [@lekhasaravanakumar](https://github.com/lekhasaravanakumar)
-- **Victoria** — [@victoriap537](https://github.com/victoriap537)
+- **Lekha** - [@lekhasaravanakumar](https://github.com/lekhasaravanakumar)
+- **Victoria** - [@victoriap537](https://github.com/victoriap537)
 
 Individual contributions will be recorded as each person completes their assigned work.
