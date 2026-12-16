@@ -166,7 +166,6 @@ After her research is added, we will compare all three competitors and agree on 
 
 ### Victoria - @victoriap537
 
-Victoria's contribution is the third competitor research, including evidence from the original website, a comparison with Rareaway and Offbeat Hideaways, a challenge to one current assumption, and a recommendation for the presentation approach that best supports the chosen customer task.
 
 ### Shared work still to do
 
