@@ -23,5 +23,3 @@ See [Review 1 research](docs/review-1-research.md) for the working research reco
 
 - **Lekha** - [@lekhasaravanakumar](https://github.com/lekhasaravanakumar)
 - **Victoria** - [@victoriap537](https://github.com/victoriap537)
-
-Individual contributions will be recorded as each person completes their assigned work.
