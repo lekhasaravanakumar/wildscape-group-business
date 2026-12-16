@@ -1,4 +1,4 @@
-# Review 1 — Research
+# Review 1 - Research
 
 **Project:** Wildscape  
 **Research date:** December 16, 2026  
@@ -24,7 +24,7 @@ A person wants a short break from their normal routine and is looking for somewh
 
 ---
 
-## Competitor 1 — Rareaway
+## Competitor 1 - Rareaway
 
 **Website:** [Rareaway](https://rareaway.com/)  
 **Pages reviewed:** [All stays](https://rareaway.com/stays), [Collections](https://rareaway.com/escapes), [Ask Rareaway](https://rareaway.com/ask), [About](https://rareaway.com/about)  
@@ -58,7 +58,7 @@ A typical price guide for two people does not immediately tell a group how much 
 
 ---
 
-## Competitor 2 — Offbeat Hideaways
+## Competitor 2 - Offbeat Hideaways
 
 **Website:** [Offbeat Hideaways](https://offbeathideaways.com/)  
 **Page reviewed:** Homepage and the stay examples displayed there  
@@ -94,7 +94,7 @@ The homepage examples show nightly-price and review information, but group-plann
 
 ## Two ways to present Wildscape
 
-### Approach A — Discover by experience
+### Approach A - Discover by experience
 
 Take inspiration from Rareaway's categories and collections. Use large photos, curated groups of stays, and categories such as treehouses, glass cabins, domes, and remote escapes. Visitors can start by choosing the kind of experience they want, even if they have not picked a destination.
 
@@ -102,7 +102,7 @@ Take inspiration from Rareaway's categories and collections. Use large photos, c
 
 **Possible weakness:** Someone who already has a group size and budget may need to do extra work to check whether a place is practical.
 
-### Approach B — Find and compare stays
+### Approach B - Find and compare stays
 
 Put practical search and comparison first. Visitors could enter a destination or region, guest count, and budget, then compare cards showing capacity, price, sleeping arrangements, and booking links.
 
@@ -134,7 +134,7 @@ Observe whether they start with stay type, location, guest count, or price; whet
 
 ---
 
-## Peer feedback — pending
+## Peer feedback - pending
 
 A peer still needs to open an original competitor website and question one assumption. No response has been recorded yet.
 
@@ -146,21 +146,11 @@ Record the actual response, which site they opened, and what they found. Then de
 
 ---
 
-## Third competitor — Victoria's research
+## Third competitor - Victoria's research
 
 **Status:** Assigned, not yet completed.
 
-Victoria will independently research a third relevant website and add:
-
-- Website link and date reviewed.
-- What the site offers and who it appears to serve.
-- How visitors browse or search.
-- Information shown on stay cards and individual listings.
-- Specific examples from the original website.
-- Strengths and weaknesses for the friends-planning-a-getaway customer.
-- At least two feature ideas Wildscape could learn from.
-- One assumption from our current research that the third site supports or challenges, with evidence.
-- Her recommendation for which presentation approach is stronger and why.
+Victoria's third-competitor research will include the website link and review date, what the site offers and who it serves, how visitors browse or search, details shown on stay cards and individual listings, examples from the original website, strengths and weaknesses for the friends-planning-a-getaway customer, feature ideas Wildscape could learn from, evidence that supports or challenges one of our assumptions, and her recommendation for the stronger presentation approach.
 
 After her research is added, we will compare all three competitors and agree on the direction together.
 
@@ -168,18 +158,15 @@ After her research is added, we will compare all three competitors and agree on 
 
 ## Team contributions
 
-### Lekha — @lekhasaravanakumar
+### Lekha - @lekhasaravanakumar
 
 - Researched Rareaway and Offbeat Hideaways.
 - Compared their discovery and listing approaches.
 - Drafted the two customer profiles, chosen customer task, feature ideas, assumptions, and proposed test.
 
-### Victoria — @victoriap537
+### Victoria - @victoriap537
 
-- Third competitor research and evidence.
-- Compare the third competitor with Rareaway and Offbeat Hideaways.
-- Challenge one assumption using evidence from the original website.
-- Recommend which presentation approach best supports the chosen customer task.
+Victoria's contribution is the third competitor research, including evidence from the original website, a comparison with Rareaway and Offbeat Hideaways, a challenge to one current assumption, and a recommendation for the presentation approach that best supports the chosen customer task.
 
 ### Shared work still to do
 
