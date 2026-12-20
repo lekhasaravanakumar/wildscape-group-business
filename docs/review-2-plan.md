@@ -18,9 +18,9 @@
 
 > Imagine you and three friends are planning a weekend getaway. Use Wildscape to discover two unusual places to stay, check that each can accommodate four guests, and compare their estimated nightly prices and features.
 
-## Two approaches considered
+## Design approaches considered
 
-### Approach A: Discovery
+### Discovery
 
 Visitors begin with photography, accommodation categories, and curated stay cards. They can explore before choosing a destination. Listing details and a shortlist help them move from inspiration to a decision.
 
@@ -28,17 +28,17 @@ Visitors begin with photography, accommodation categories, and curated stay card
 
 **Risk:** Practical group details may be harder to find if they are hidden too far inside a listing.
 
-### Approach B: Search and comparison
+### Search and comparison
 
-Visitors begin with practical filters such as location, guest count, and budget. Results emphasize capacity, price, sleeping arrangements, and side-by-side comparison.
+An alternative approach is to begin with practical filters such as location, guest count, and budget. Results emphasize capacity, price, sleeping arrangements, and side-by-side comparison.
 
 **Strength:** Helps groups narrow down options quickly.
 
 **Risk:** Could feel like a standard rental search site and make discovery less engaging.
 
-### Planned distinction between versions
+### Selected direction
 
-Lekha is responsible for Discovery. Victoria is responsible for Comparison. Both versions address the same customer and task, but use different starting points and layouts. Victoria's version and contributions will be documented by Victoria.
+This individual build uses the Discovery approach: visitors start with visual inspiration and categories, then inspect details and shortlist stays. The overall customer task still includes comparing two options.
 
 ## Discovery page structure
 
@@ -51,7 +51,7 @@ The first build is a responsive single-page website with these sections:
 5. **Stay details:** A detail dialog with description, capacity, sleeping arrangement, and sample nightly price.
 6. **Shortlist and comparison:** Save stays and select two to compare their basic details.
 
-## User stories owned by Lekha
+## User stories
 
 1. As a traveler, I want to browse different types of unusual accommodations so I can discover interesting places for my weekend getaway.
 2. As a traveler, I want to filter stays by category so I can narrow the options to experiences that interest my group.
@@ -100,7 +100,7 @@ Record:
 
 Also check the page on a phone-sized screen, navigate with a keyboard, test the dialog controls, and refresh the page to confirm the shortlist is retained in the same browser.
 
-## Ownership and contribution record
+## Individual contribution record
 
 ### Lekha - Discovery
 
@@ -108,14 +108,6 @@ Also check the page on a phone-sized screen, navigate with a keyboard, test the 
 - Defined the Discovery page structure and user stories above.
 - Responsible for implementing and testing the Discovery version.
 - Will document actual testing, feedback, and changes after they happen.
-
-### Victoria - Comparison
-
-Victoria's Comparison plan, implementation, testing, and contribution record must be added by Victoria. They are intentionally not written here on her behalf.
-
-### Shared decisions
-
-Both teammates should agree on the target customer, main task, how the two versions will be tested, and which version is selected for improvement. Each teammate should record their own work separately.
 
 ## Status
 
