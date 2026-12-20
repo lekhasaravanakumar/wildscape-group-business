@@ -38,13 +38,16 @@ A group planning a trip can see lower-cost sample options first or compare highe
 - Updated `styles.css` so the control fits the existing results layout and can wrap on smaller screens.
 - Existing search and category filtering remain available.
 
-## Checks still required
+## Live-site checks
 
-These are not marked as passed until they are tested on the live site:
+The following checks were completed by Lekha on the published Discovery website:
 
-- [ ] Choose Price: low to high and confirm the sample prices appear in ascending order.
-- [ ] Choose Price: high to low and confirm the sample prices appear in descending order.
-- [ ] Change the category filter while sorting and confirm only matching stays appear in the selected price order.
+- [x] Choose Price: low to high and confirm the sample prices appear in ascending order.
+- [x] Choose Price: high to low and confirm the sample prices appear in descending order.
+- [x] Change the category filter across the available categories and confirm the matching stays remain correctly sorted by price.
+
+Still to be checked:
+
 - [ ] Search for a stay while sorting and confirm the matching result remains correct.
 - [ ] Check the sort control on a phone-sized screen and with keyboard navigation.
 - [ ] Ask an outside peer to complete the customer task without coaching.
