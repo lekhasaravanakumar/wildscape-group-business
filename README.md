@@ -13,23 +13,22 @@ Wildscape is for travelers who want more than just another hotel room. Whether i
 - [x] Create the project repository
 - [ ] Complete Review 1 competitor research and peer feedback
 - [x] Create the Review 2 Discovery planning document
-- [ ] Complete both website versions and compare them
+- [ ] Complete website versions and compare them
 - [ ] Test and improve the selected version
 - [ ] Complete individual portfolio articles
 
 ## Project files
 
 - [Review 1 research](docs/review-1-research.md)
-- [Review 2 plan: Discovery (Lekha)](docs/review-2-plan.md)
+- [Review 2 plan: Discovery](docs/review-2-plan.md)
 - [Discovery website source](index.html)
 - [Discovery styles](styles.css)
 - [Discovery interactions](script.js)
 
 The Discovery website uses fictional sample accommodations and prices for the class demo. It does not make reservations or process payments. Its shortlist is saved locally in the same browser.
 
-**Publishing note:** GitHub Pages is not enabled for this repository yet. The site source is in the repository, but a live website URL is not available until Pages is enabled and deployment completes.
+**Publishing note:** GitHub Pages must be enabled for this repository before a live website URL is available.
 
-## Team
+## Individual work documented here
 
-- **Lekha** - [@lekhasaravanakumar](https://github.com/lekhasaravanakumar), Discovery version
-- **Victoria** - [@victoriap537](https://github.com/victoriap537), Comparison version
+- **Lekha:** Discovery planning, website implementation, and testing documentation.
