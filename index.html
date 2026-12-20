@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover unusual places to stay with Wildscape. Explore treehouses, glass cabins, domes, and tiny homes.">
+  <meta name="theme-color" content="#f4f1e8">
+  <title>Wildscape | Find a Stay Beyond the Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="demo-banner">CLASS PROJECT DEMO · SAMPLE STAYS AND PRICES · NO BOOKINGS OR PAYMENTS</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Wildscape home">
+      <span class="brand-mark" aria-hidden="true">W</span>
+      <span>WILDSCAPE</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#explore">Explore stays</a>
+      <a href="#about">Our approach</a>
+      <a href="#shortlist">Shortlist <span class="nav-count" id="navCount">0</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A DIFFERENT KIND OF GETAWAY</p>
+        <h1>Find a stay<br><em>beyond the ordinary.</em></h1>
+        <p class="hero-intro">Little hideaways. Big views. Places that make the journey feel like part of the story.</p>
+        <a class="button button-dark" href="#explore">Explore unusual stays <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-line"></span> Curated inspiration for your next escape</div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1500&q=85" alt="Cabin tucked among tall trees">
+        <div class="image-caption"><span>01 / FIND YOUR PLACE</span><span>Somewhere unexpected</span></div>
+      </div>
+      <div class="hero-side-label">ESCAPE THE EVERYDAY · DISCOVER SOMETHING NEW</div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <p class="eyebrow">THE WILDSCAPE IDEA</p>
+      <p class="intro-statement">Not just somewhere to sleep. <em>Somewhere to remember.</em></p>
+      <p class="intro-description">Wildscape brings unusual stays into one place, so your next weekend away can start with a little inspiration.</p>
+    </section>
+
+    <section class="categories section-pad" aria-labelledby="categoryHeading">
+      <div class="section-heading">
+        <div><p class="eyebrow">START WITH A FEELING</p><h2 id="categoryHeading">What are you drawn to?</h2></div>
+        <p>Explore by the kind of place you want to wake up in.</p>
+      </div>
+      <div class="category-grid">
+        <button class="category-tile" data-category="Treehouse">
+          <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=80" alt="">
+          <span>01</span><strong>Treehouses</strong><i>↑</i>
+        </button>
+        <button class="category-tile" data-category="Glass cabin">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt="">
+          <span>02</span><strong>Glass cabins</strong><i>↑</i>
+        </button>
+        <button class="category-tile" data-category="Dome">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=80" alt="">
+          <span>03</span><strong>Domes</strong><i>↑</i>
+        </button>
+        <button class="category-tile" data-category="Tiny home">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt="">
+          <span>04</span><strong>Tiny homes</strong><i>↑</i>
+        </button>
+      </div>
+    </section>
+
+    <section class="explore-section section-pad" id="explore">
+      <div class="section-heading explore-heading">
+        <div><p class="eyebrow">THE STAY COLLECTION</p><h2>Somewhere out there.</h2></div>
+        <p>Browse the collection and save the places that feel right for your next getaway.</p>
+      </div>
+      <div class="explore-controls">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search a stay or region..." aria-label="Search stays by name or region"></label>
+        <div class="filter-list" role="group" aria-label="Filter stays by category">
+          <button class="filter-button active" data-filter="All">All stays</button>
+          <button class="filter-button" data-filter="Treehouse">Treehouses</button>
+          <button class="filter-button" data-filter="Glass cabin">Glass cabins</button>
+          <button class="filter-button" data-filter="Dome">Domes</button>
+          <button class="filter-button" data-filter="Tiny home">Tiny homes</button>
+        </div>
+      </div>
+      <div class="results-meta"><span id="resultsCount">6 stays to discover</span><span>All prices shown are sample nightly estimates</span></div>
+      <div class="stay-grid" id="stayGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No stays match that search. Try another category or search term.</p>
+    </section>
+
+    <section class="shortlist-section section-pad" id="shortlist">
+      <div class="shortlist-top">
+        <div><p class="eyebrow">KEEP THE GOOD ONES CLOSE</p><h2>Your shortlist<span class="shortlist-count" id="shortlistCount">0</span></h2></div>
+        <p>Save the places you want to come back to. Your shortlist stays in this browser for the demo.</p>
+      </div>
+      <div class="shortlist-content" id="shortlistContent"><p class="shortlist-empty">Your shortlist is empty. Explore the collection and save a stay you like.</p></div>
+      <div class="compare-action-row">
+        <p id="compareHint">Choose up to two saved stays to compare their details.</p>
+        <button class="button button-outline" id="compareButton" disabled>Compare selected <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section class="closing-note">
+      <p class="eyebrow">YOUR NEXT STORY STARTS SOMEWHERE</p>
+      <h2>Take the scenic<br><em>way out.</em></h2>
+      <a class="button button-light" href="#explore">Find your kind of stay <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark">W</span><span>WILDSCAPE</span></a>
+    <p>Discover places worth getting away for.</p>
+    <span>DISCOVERY · BUILD A · CLASS PROJECT</span>
+  </footer>
+
+  <dialog class="stay-dialog" id="stayDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" id="dialogClose" aria-label="Close details">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <dialog class="compare-dialog" id="compareDialog" aria-labelledby="compareTitle">
+    <button class="dialog-close" id="compareClose" aria-label="Close comparison">×</button>
+    <div id="compareContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
