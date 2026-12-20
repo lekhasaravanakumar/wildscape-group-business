@@ -9,20 +9,21 @@ Wildscape is for travelers who want more than just another hotel room. Whether i
 
 ## Project status
 
-- [x] Choose the business concept and brand name
 - [ ] Complete Review 1 competitor research and peer feedback
 - [x] Create the Review 2 Discovery planning document
 - [x] Build the Discovery website
 - [x] Document the individual Discovery build and checks for Review 3
+- [x] Implement a Discovery price-sorting improvement for Review 4
+- [ ] Complete live checks of the improvement and outside-peer retry
 - [ ] Complete the group comparison of website versions
-- [ ] Complete outside-peer testing and choose the version to improve
-- [ ] Complete Review 4 improvements and individual portfolio articles
+- [ ] Complete individual portfolio articles
 
 ## Project files
 
 - [Review 1 research](docs/review-1-research.md)
 - [Review 2 plan: Discovery](docs/review-2-plan.md)
 - [Review 3 build and test: Discovery](docs/review-3-discovery.md)
+- [Review 4 improvement: Discovery](docs/review-4-discovery.md)
 - [Discovery live website](https://lekhasaravanakumar.github.io/wildscape-group-business/)
 - [Discovery website source](index.html)
 - [Discovery styles](styles.css)
@@ -32,4 +33,4 @@ The Discovery website uses fictional sample accommodations and prices for the cl
 
 ## Individual work documented here
 
-- **Lekha:** Discovery planning, website implementation, and individual testing documentation.
+- **Lekha:** Discovery planning, website implementation, individual testing, and the documented price-sorting improvement.
