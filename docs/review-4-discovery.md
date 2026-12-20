@@ -48,7 +48,7 @@ The following checks were completed by Lekha on the published Discovery website:
 
 Still to be checked:
 
-- [ ] Search for a stay while sorting and confirm the matching result remains correct.
+- [x] Search for a stay while a price sort is selected and confirm the matching result remains correct.
 - [ ] Check the sort control on a phone-sized screen and with keyboard navigation.
 - [ ] Ask an outside peer to complete the customer task without coaching.
 - [ ] Record the peer's actual comments and any point where they got stuck.
