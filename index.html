@@ -55,22 +55,10 @@
         <p>Explore by the kind of place you want to wake up in.</p>
       </div>
       <div class="category-grid">
-        <button class="category-tile" data-category="Treehouse">
-          <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=80" alt="">
-          <span>01</span><strong>Treehouses</strong><i>↑</i>
-        </button>
-        <button class="category-tile" data-category="Glass cabin">
-          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt="">
-          <span>02</span><strong>Glass cabins</strong><i>↑</i>
-        </button>
-        <button class="category-tile" data-category="Dome">
-          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=80" alt="">
-          <span>03</span><strong>Domes</strong><i>↑</i>
-        </button>
-        <button class="category-tile" data-category="Tiny home">
-          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt="">
-          <span>04</span><strong>Tiny homes</strong><i>↑</i>
-        </button>
+        <button class="category-tile" data-category="Treehouse"><img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=80" alt=""><span>01</span><strong>Treehouses</strong><i>↑</i></button>
+        <button class="category-tile" data-category="Glass cabin"><img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt=""><span>02</span><strong>Glass cabins</strong><i>↑</i></button>
+        <button class="category-tile" data-category="Dome"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=80" alt=""><span>03</span><strong>Domes</strong><i>↑</i></button>
+        <button class="category-tile" data-category="Tiny home"><img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=700&q=80" alt=""><span>04</span><strong>Tiny homes</strong><i>↑</i></button>
       </div>
     </section>
 
@@ -89,7 +77,7 @@
           <button class="filter-button" data-filter="Tiny home">Tiny homes</button>
         </div>
       </div>
-      <div class="results-meta"><span id="resultsCount">6 stays to discover</span><span>All prices shown are sample nightly estimates</span></div>
+      <div class="results-meta"><span id="resultsCount" aria-live="polite">6 stays to discover</span><label class="sort-control">Sort by <select id="sortSelect" aria-label="Sort stays"><option value="featured">Featured</option><option value="low-high">Price: low to high</option><option value="high-low">Price: high to low</option></select></label><span>All prices shown are sample nightly estimates</span></div>
       <div class="stay-grid" id="stayGrid" aria-live="polite"></div>
       <p class="empty-state" id="emptyState" hidden>No stays match that search. Try another category or search term.</p>
     </section>
@@ -119,14 +107,8 @@
     <span>DISCOVERY · BUILD A · CLASS PROJECT</span>
   </footer>
 
-  <dialog class="stay-dialog" id="stayDialog" aria-labelledby="dialogTitle">
-    <button class="dialog-close" id="dialogClose" aria-label="Close details">×</button>
-    <div id="dialogContent"></div>
-  </dialog>
-  <dialog class="compare-dialog" id="compareDialog" aria-labelledby="compareTitle">
-    <button class="dialog-close" id="compareClose" aria-label="Close comparison">×</button>
-    <div id="compareContent"></div>
-  </dialog>
+  <dialog class="stay-dialog" id="stayDialog" aria-labelledby="dialogTitle"><button class="dialog-close" id="dialogClose" aria-label="Close details">×</button><div id="dialogContent"></div></dialog>
+  <dialog class="compare-dialog" id="compareDialog" aria-labelledby="compareTitle"><button class="dialog-close" id="compareClose" aria-label="Close comparison">×</button><div id="compareContent"></div></dialog>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
