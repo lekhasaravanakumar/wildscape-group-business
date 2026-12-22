@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wildscape — Comparison Build B</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #f7f9f7;
+      color: #1f2933;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid #d9e2ec;
+    }
+    nav a {
+      color: #2f6f4e;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    h1 { margin: 0 0 0.5rem; }
+    .note {
+      font-size: 0.9rem;
+      color: #52606d;
+      margin-bottom: 1.5rem;
+    }
+    .controls {
+      background: #ffffff;
+      padding: 1rem;
+      border-radius: 8px;
+      border: 1px solid #d9e2ec;
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #d9e2ec;
+    }
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #e4e7eb;
+    }
+    th {
+      background: #eef4f0;
+      font-weight: 600;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .fits { background: #d4edda; color: #155724; }
+    .too-small { background: #f8d7da; color: #721c24; }
+  </style>
+</head>
+<body>
+  <nav>
+    <strong>Wildscape</strong>
+    <a href="index.html">← Back to Discovery Build A</a>
+  </nav>
+
+  <h1>Comparison Build B</h1>
+  <p class="note">
+    Side-by-side comparison for price, guest capacity, and location.
+    <em>(Sample stay listings and prices below are simulated placeholder data.)</em>
+  </p>
+
+  <div class="controls">
+    <label>
+      <strong>Group size:</strong>
+      <input type="number" id="guestCount" value="4" min="1" max="12" style="width: 60px; padding: 0.3rem;" />
+    </label>
+    <label>
+      <strong>Nights:</strong>
+      <input type="number" id="nightCount" value="2" min="1" max="14" style="width: 60px; padding: 0.3rem;" />
+    </label>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th>Pine Ridge Treehouse</th>
+        <th>Cedar Creek Cabin</th>
+        <th>Glass Meadow Tiny Home</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Type</strong></td>
+        <td>Treehouse</td>
+        <td>Cabin</td>
+        <td>Tiny Home</td>
+      </tr>
+      <tr>
+        <td><strong>Location</strong></td>
+        <td>Catskills, NY</td>
+        <td>Poconos, PA</td>
+        <td>Hudson Valley, NY</td>
+      </tr>
+      <tr>
+        <td><strong>Max Guests</strong></td>
+        <td>4 guests</td>
+        <td>8 guests</td>
+        <td>2 guests</td>
+      </tr>
+      <tr>
+        <td><strong>Fits Your Group?</strong></td>
+        <td id="fit-0"></td>
+        <td id="fit-1"></td>
+        <td id="fit-2"></td>
+      </tr>
+      <tr>
+        <td><strong>Nightly Rate</strong></td>
+        <td>$240 / night</td>
+        <td>$360 / night</td>
+        <td>$190 / night</td>
+      </tr>
+      <tr>
+        <td><strong>Est. Total Stay</strong></td>
+        <td id="total-0"></td>
+        <td id="total-1"></td>
+        <td id="total-2"></td>
+      </tr>
+      <tr>
+        <td><strong>Est. Cost / Person</strong></td>
+        <td id="pp-0"></td>
+        <td id="pp-1"></td>
+        <td id="pp-2"></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <script>
+    const stays = [
+      { maxGuests: 4, rate: 240 },
+      { maxGuests: 8, rate: 360 },
+      { maxGuests: 2, rate: 190 }
+    ];
+
+    function updateTable() {
+      const guests = Math.max(1, parseInt(document.getElementById("guestCount").value) || 1);
+      const nights = Math.max(1, parseInt(document.getElementById("nightCount").value) || 1);
+
+      stays.forEach((stay, i) => {
+        const fitEl = document.getElementById(`fit-${i}`);
+        const total = stay.rate * nights;
+        const perPerson = total / guests;
+
+        if (guests <= stay.maxGuests) {
+          fitEl.innerHTML = `<span class="badge fits">Fits group</span>`;
+        } else {
+          fitEl.innerHTML = `<span class="badge too-small">Too small (max ${stay.maxGuests})</span>`;
+        }
+
+        document.getElementById(`total-${i}`).textContent = `$${total.toFixed(0)}`;
+        document.getElementById(`pp-${i}`).textContent = `$${perPerson.toFixed(2)} / person`;
+      });
+    }
+
+    document.getElementById("guestCount").addEventListener("input", updateTable);
+    document.getElementById("nightCount").addEventListener("input", updateTable);
+    updateTable();
+  </script>
+</body>
+</html>
