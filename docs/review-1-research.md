@@ -94,7 +94,7 @@ The homepage examples show nightly-price and review information, but group-plann
 
 **Website:** [Hipcamp](https://www.hipcamp.com)
 **Pages reviewed:** Homepage and Large Group Booking Page
-**Date reviewed:** December 20, 2026
+**Date reviewed:** December 22, 2026
 
 ### What it offers
 
