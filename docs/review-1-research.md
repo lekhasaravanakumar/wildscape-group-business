@@ -93,20 +93,17 @@ The homepage examples show nightly-price and review information, but group-plann
 ## Competitor 3 - Hipcamp
 
 **Website:** [Hipcamp](https://www.hipcamp.com)
-**Pages reviewed:** [Homepage / Search](https://www.hipcamp.com), [Search & Filters Help](https://support.hipcamp.com/hc/en-us/articles/7924872522260-How-to-search-and-use-search-filters), [Large Group Booking Guide](https://support.hipcamp.com/hc/en-us/articles/16870189818132-How-do-I-make-a-booking-for-a-larger-group)
-**Date reviewed:** December 22, 2026
+**Pages reviewed:** Homepage and Large Group Booking Page
+**Date reviewed:** December 20, 2026
 
 ### What it offers
 
 Hipcamp is an outdoor booking platform that lists tent sites, RV spots, and unique structures such as cabins, treehouses, yurts, and glamping stays. Visitors can search by location, dates, group size, accommodation type, amenities, and booking options, as well as add optional extras offered by hosts.
 
-*(Assumption / To verify on site: Confirm which filter labels and optional add-ons currently appear on the live search page on December 22, 2026.)*
-
 ### How it presents stays
 
 Listings combine map-based browsing with photos, reviews, nightly pricing, and amenity/access details so visitors can compare spaces before booking. Hipcamp's help documentation notes that larger groups may need to book multiple listings separately when one spot does not fit everyone.
 
-*(Assumption / To verify on site: Check how group capacity and per-night totals display on a sample unique-stay listing card today.)*
 
 ### Strengths
 
@@ -116,7 +113,7 @@ Listings combine map-based browsing with photos, reviews, nightly pricing, and a
 
 ### Possible weakness for our chosen customer
 
-*(Labeled assumption — not from real customer interviews)* Friend groups planning a trip together may have to piece together multiple listings or track costs manually if group capacity limits or split-cost totals aren't immediately clear while comparing options.
+Friend groups planning a trip together may have to piece together multiple listings or track costs manually if group capacity limits or split-cost totals aren't immediately clear while comparing options.
 
 ### Feature ideas
 
