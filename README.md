@@ -34,3 +34,5 @@ The Discovery website uses fictional sample accommodations and prices for the cl
 ## Individual work documented here
 
 - **Lekha:** Discovery planning, website implementation, individual testing, and the documented price-sorting improvement.
+
+- **Victoria:** Research on third competitor, testing, built Comparison Build B page
